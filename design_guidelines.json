@@ -1,0 +1,172 @@
+{
+  "design_system": {
+    "identity": {
+      "name": "Lumina Learning",
+      "archetype": "Organic Modernism",
+      "vibe": "Growth, Clarity, Human-Centric",
+      "principle": "Fusion of Earthy Warmth and Digital Precision"
+    },
+    "typography": {
+      "font_family": {
+        "heading": "Manrope, sans-serif",
+        "body": "DM Sans, sans-serif",
+        "mono": "JetBrains Mono, monospace"
+      },
+      "scale": {
+        "h1": "text-5xl md:text-7xl font-bold tracking-tight leading-[1.1]",
+        "h2": "text-4xl md:text-5xl font-semibold tracking-tight",
+        "h3": "text-2xl md:text-3xl font-medium",
+        "body_lg": "text-lg md:text-xl leading-relaxed",
+        "body_base": "text-base leading-relaxed text-muted-foreground",
+        "caption": "text-sm font-medium tracking-wide uppercase text-muted-foreground"
+      },
+      "imports": [
+        "@import url('https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;500;700&family=Manrope:wght@300;400;600;800&display=swap');"
+      ]
+    },
+    "colors": {
+      "palette": {
+        "background": "#FDFBF7",
+        "foreground": "#1A1A1A",
+        "card": "#FFFFFF",
+        "card_foreground": "#1A1A1A",
+        "popover": "#FFFFFF",
+        "popover_foreground": "#1A1A1A",
+        "primary": "#1A3C34",
+        "primary_foreground": "#FFFFFF",
+        "secondary": "#E8E6E1",
+        "secondary_foreground": "#1A3C34",
+        "muted": "#F2F0EB",
+        "muted_foreground": "#6B6965",
+        "accent": "#D4F238",
+        "accent_foreground": "#1A3C34",
+        "destructive": "#FF4D4D",
+        "destructive_foreground": "#FFFFFF",
+        "border": "#E6E4DF",
+        "input": "#E6E4DF",
+        "ring": "#1A3C34"
+      },
+      "usage": {
+        "primary_action": "bg-primary text-primary-foreground hover:bg-primary/90",
+        "secondary_action": "bg-secondary text-secondary-foreground hover:bg-secondary/80",
+        "accent_highlight": "bg-accent text-accent-foreground font-bold",
+        "subtle_border": "border border-border/50"
+      }
+    },
+    "visual_enhancers": {
+      "radius": "0.75rem",
+      "shadows": {
+        "soft": "0 4px 20px -2px rgba(26, 60, 52, 0.05)",
+        "hover": "0 10px 40px -10px rgba(26, 60, 52, 0.1)"
+      },
+      "glassmorphism": {
+        "default": "bg-white/70 backdrop-blur-xl border border-white/20 shadow-sm",
+        "dark": "bg-black/60 backdrop-blur-xl border border-white/10"
+      },
+      "gradients": {
+        "hero_fade": "bg-gradient-to-b from-transparent to-[#FDFBF7]",
+        "subtle_glow": "bg-gradient-to-tr from-accent/20 via-transparent to-transparent"
+      }
+    },
+    "layout_strategies": {
+      "spacing": {
+        "container_padding": "px-6 md:px-12 lg:px-24",
+        "section_gap": "py-24 md:py-32",
+        "element_gap": "gap-6 md:gap-8"
+      },
+      "grids": {
+        "bento_marketing": "grid grid-cols-1 md:grid-cols-12 gap-8",
+        "dashboard_control": "grid grid-cols-1 md:grid-cols-4 gap-6",
+        "card_list": "grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"
+      }
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "h-12 px-8 rounded-full bg-primary text-white font-semibold hover:scale-[1.02] active:scale-[0.98] transition-all duration-300 shadow-lg shadow-primary/20",
+      "secondary": "h-12 px-8 rounded-full bg-secondary text-primary font-medium hover:bg-secondary/80 transition-all",
+      "ghost": "h-12 px-6 rounded-full hover:bg-muted text-foreground/80 hover:text-foreground transition-all",
+      "accent": "h-12 px-8 rounded-full bg-accent text-accent-foreground font-bold hover:brightness-110 shadow-[0_0_20px_rgba(212,242,56,0.4)] transition-all"
+    },
+    "cards": {
+      "feature": "p-8 rounded-3xl bg-white border border-border/40 shadow-soft hover:shadow-hover transition-all duration-500 group",
+      "course": "overflow-hidden rounded-2xl bg-white border border-border/20 shadow-sm hover:shadow-md transition-all group",
+      "dashboard_metric": "p-6 rounded-2xl bg-white border border-border/50 shadow-sm flex flex-col justify-between h-full"
+    },
+    "inputs": {
+      "default": "h-12 rounded-xl border-border bg-white/50 focus:bg-white focus:ring-2 focus:ring-primary/20 transition-all"
+    }
+  },
+  "assets": {
+    "images": {
+      "hero_main": "https://images.pexels.com/photos/5940719/pexels-photo-5940719.jpeg",
+      "students_library": "https://images.pexels.com/photos/9159076/pexels-photo-9159076.jpeg",
+      "abstract_shape_1": "https://images.pexels.com/photos/9436715/pexels-photo-9436715.jpeg",
+      "abstract_shape_2": "https://images.pexels.com/photos/3824708/pexels-photo-3824708.jpeg",
+      "abstract_shape_3": "https://images.pexels.com/photos/13807432/pexels-photo-13807432.jpeg",
+      "logo_placeholder": "https://images.pexels.com/photos/9949424/pexels-photo-9949424.jpeg"
+    },
+    "icons": {
+      "library": "lucide-react",
+      "preferred_set": ["BookOpen", "GraduationCap", "PlayCircle", "Trophy", "Users", "Zap", "LayoutDashboard", "Settings"]
+    }
+  },
+  "instructions_to_main_agent": {
+    "general": [
+      "Implement the 'Organic Modernism' theme strictly.",
+      "Use the 'Manrope' font for all headings and 'DM Sans' for body text.",
+      "Ensure all containers with borders have at least 'p-6' padding.",
+      "Use the 'Acid Lime' (#D4F238) accent color sparingly for high-impact CTAs or highlights.",
+      "Do not use generic 'Inter' font.",
+      "For the Dashboard, use the 'Control Room' grid layout defined in layout_strategies.",
+      "For the Landing Page, use the 'Bento' grid layout.",
+      "All interactive elements must have 'data-testid' attributes."
+    ],
+    "tailwind_config_update": {
+      "extend": {
+        "colors": {
+          "background": "#FDFBF7",
+          "foreground": "#1A1A1A",
+          "primary": "#1A3C34",
+          "primary-foreground": "#FFFFFF",
+          "secondary": "#E8E6E1",
+          "secondary-foreground": "#1A3C34",
+          "accent": "#D4F238",
+          "accent-foreground": "#1A3C34",
+          "muted": "#F2F0EB",
+          "muted-foreground": "#6B6965",
+          "border": "#E6E4DF"
+        },
+        "fontFamily": {
+          "sans": ["DM Sans", "sans-serif"],
+          "heading": ["Manrope", "sans-serif"]
+        },
+        "borderRadius": {
+          "lg": "0.75rem",
+          "md": "0.5rem",
+          "sm": "0.25rem"
+        }
+      }
+    }
+  },
+  "universal_guidelines": [
+    "Dark colors look good when used independently without gradients. DO NOT use dark colors as gradients",
+    "Don't make generic centered layouts, simplistic gradients, and uniform styling.",
+    "Create depth through layered design elements with z-index hierarchy",
+    "Use glass-morphism effects with backdrop filters (12-24px blur)",
+    "You MUST NOT apply universal transition. Eg: transition: all. This results in breaking transforms. Always add transitions for specific interactive elements like button, input excluding transforms",
+    "You MUST NOT center align the app container, ie do not add .App { text-align: center; } in the css file. This disrupts the human natural reading flow of text",
+    "Always use modern button styles like pill-shaped, or sharp button with interaction animations & color relevant to the app style",
+    "NEVER: use AI assistant Emoji characters like 🤖🧠💭💡🔮🎯📚🎭🎬🎪🎉🎊🎁🎀🎂🍰🎈🎨🎰💰💵💳🏦💎🪙💸🤑📊📈📉💹🔢🏆🥇 etc for icons.",
+    "Every interaction needs micro-animations - hover states, transitions, parallax effects, and entrance animations. Static = dead.",
+    "Use 2-3x more spacing than feels comfortable. Cramped designs look cheap.",
+    "Subtle grain textures, noise overlays, custom cursors, selection states, and loading animations: separates good from extraordinary.",
+    "Main agent relies on these image URLs. Missing categories (especially sponsor logos) = main agent will use placeholder text which is FORBIDDEN",
+    "Prioritize using pre-existing components from src/components/ui when applicable",
+    "Create new components that match the style and conventions of existing components when needed",
+    "Examine existing components to understand the project's component patterns before creating new ones",
+    "Components MUST use named exports (export const ComponentName = ...)",
+    "Pages MUST use default exports (export default function PageName() {...})",
+    "Use sonner for toasts"
+  ]
+}
